@@ -6,7 +6,13 @@
 		<meta name="text-scale" content="scale" />
 		%sveltekit.head%
 	</head>
-	<body data-sveltekit-preload-data="hover">
-		<div style="display: contents">%sveltekit.body%</div>
+	<!-- 2. Enable full-page dark mode & ambient orbs -->
+	<body data-sveltekit-preload-data="hover" class="slop-body slop-grid-bg" data-slop-level="3">
+		<div class="slop-orb-layer">
+			<div class="slop-orb slop-orb-purple"></div>
+			<div class="slop-orb slop-orb-cyan"></div>
+		</div>
+		<!-- Your content goes here ✨ -->
+		<div class="slop-content-layer" style="display: contents">%sveltekit.body%</div>
 	</body>
 </html>
