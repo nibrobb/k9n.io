@@ -12,10 +12,12 @@
 	}
 
 	// Each space-separated word gets its own numeronym, joined by hyphens,
-	// e.g. "hello world" => h3o-w3d
+	// e.g. "hello world" => h3o-w3d. Nothing is shown unless at least one
+	// word is long enough to abbreviate.
 	const numeronym = $derived.by(() => {
-		if (Array.from(trimmed).length < 3) return '';
-		return trimmed.toLowerCase().split(/\s+/).map(abbreviate).join('-');
+		const words = trimmed.toLowerCase().split(/\s+/);
+		if (!words.some((word) => Array.from(word).length >= 3)) return '';
+		return words.map(abbreviate).join('-');
 	});
 </script>
 
@@ -43,7 +45,7 @@
 				</output>
 			</div>
 		{:else if trimmed.length > 0}
-			<p class="slop-muted">Enter at least 3 characters.</p>
+			<p class="slop-muted">Enter a word with at least 3 characters.</p>
 		{/if}
 	</div>
 </div>

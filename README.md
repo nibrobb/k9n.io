@@ -10,7 +10,7 @@ A small SvelteKit app that turns words into [numeronyms](https://en.wikipedia.or
 | `internationalization` | `i18n`    |
 | `hello world`          | `h3o-w3d` |
 
-Each space-separated word gets its own numeronym, joined by hyphens.
+Each space-separated word gets its own numeronym, joined by hyphens. Output is lowercase. Words shorter than 3 characters are kept as they are (`go home` → `go-h2e`), and nothing is shown until at least one word has 3 or more characters.
 
 ## Developing
 
