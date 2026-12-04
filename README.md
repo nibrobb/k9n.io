@@ -1,56 +1,44 @@
-# sv
+# k9n.io
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+> 🚧 **Work in progress.** Expect rough edges, missing features and breaking changes.
 
-## Creating a project
+A small SvelteKit app that turns words into [numeronyms](https://en.wikipedia.org/wiki/Numeronym): the first letter, the number of letters in between, then the last letter.
 
-If you're seeing this, you've probably already done this step. Congrats!
+| Input                  | Output    |
+| ---------------------- | --------- |
+| `kubernetes`           | `k8s`     |
+| `internationalization` | `i18n`    |
+| `hello world`          | `h3o-w3d` |
 
-```sh
-# create a new project
-npx sv create my-app
-```
-
-To recreate this project with the same configuration:
-
-```sh
-# recreate this project
-pnpm dlx sv@1.7.1 create --template minimal --types ts --add prettier eslint --install pnpm k9n.io
-```
-
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
+Each space-separated word gets its own numeronym, joined by hyphens.
 
 ## Developing
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+Install dependencies and start the development server:
 
 ```sh
-npm run dev
+pnpm install
+pnpm dev
 
 # or start the server and open the app in a new browser tab
-npm run dev -- --open
+pnpm dev --open
+```
+
+Type-check and lint:
+
+```sh
+pnpm check
+pnpm lint
 ```
 
 ## Building
 
-To create a production version of your app:
-
 ```sh
-npm run build
+pnpm build
 ```
 
-You can preview the production build with `npm run preview`.
+Preview the production build with `pnpm preview`.
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+## Deploying
+
+The app uses [`@sveltejs/adapter-vercel`](https://svelte.dev/docs/kit/adapter-vercel) and is deployed on [Vercel](https://vercel.com). Import the GitHub repository in Vercel; it detects SvelteKit and builds with `pnpm build`.
