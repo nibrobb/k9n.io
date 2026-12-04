@@ -1,8 +1,11 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
+	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit';
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
+
+	injectSpeedInsights();
 </script>
 
 <svelte:head>
