@@ -12,7 +12,8 @@ export default defineConfig({
 			},
 
 			// Deployed on Vercel, see https://svelte.dev/docs/kit/adapter-vercel for options.
-			adapter: adapter()
+			// Pin the runtime so local builds don't inherit the local Node version.
+			adapter: adapter({ runtime: 'nodejs24.x' })
 		})
 	]
 });
