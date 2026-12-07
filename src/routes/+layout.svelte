@@ -2,6 +2,7 @@
 	import favicon from '#lib/assets/favicon.svg';
 	import { injectSpeedInsights } from '@vercel/speed-insights/sveltekit-next';
 	import type { LayoutProps } from './$types';
+	import { asset } from '$app/paths';
 
 	let { children }: LayoutProps = $props();
 
@@ -10,8 +11,8 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<link rel="stylesheet" href="./dist/slopstrap.css" />
-	<script src="./dist/slopstrap.js" defer></script>
+	<link rel="stylesheet" href={asset("dist/slopstrap.css")} />
+	<script src={asset("dist/slopstrap.js")} defer></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
