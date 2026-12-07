@@ -11,8 +11,8 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<link rel="stylesheet" href={asset("dist/slopstrap.css")} />
-	<script src={asset("dist/slopstrap.js")} defer></script>
+	<link rel="stylesheet" href={asset('dist/slopstrap.css')} />
+	<script src={asset('dist/slopstrap.js')} defer></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
