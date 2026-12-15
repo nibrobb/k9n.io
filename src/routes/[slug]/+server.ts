@@ -1,6 +1,5 @@
 import { error, redirect } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { hashCode } from '#lib/hash.ts';
 
 export const GET: RequestHandler = ({ params }) => {
   const longerUrl = params.slug;
@@ -12,7 +11,5 @@ export const GET: RequestHandler = ({ params }) => {
 
   console.log(`Redirecting to ${decodedUrl}`);
 
-  redirect(308, decodedUrl, {
-    external: true,
-  });
+  redirect(308, decodedUrl, { external: true });
 };
