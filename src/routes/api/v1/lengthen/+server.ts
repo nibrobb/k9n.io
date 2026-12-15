@@ -1,6 +1,5 @@
 import { error } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
-import { hashCode } from '#lib/hash.ts';
 
 const PREFIX = 'https://k9n.io/';
 
