@@ -11,5 +11,5 @@ export const GET: RequestHandler = ({ params }) => {
 
   console.log(`Redirecting to ${decodedUrl}`);
 
-  redirect(308, decodedUrl, { external: true });
+  redirect(307, decodedUrl, { external: true });
 };
