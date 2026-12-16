@@ -7,3 +7,6 @@ bun.lockb
 
 # Miscellaneous
 /static/
+
+# Generated OpenAPI spec (written by the sveltekit-openapi Vite plugin)
+/src/lib/generated/

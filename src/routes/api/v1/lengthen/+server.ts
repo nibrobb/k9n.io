@@ -5,7 +5,7 @@ const PREFIX = 'https://k9n.io/';
 
 export const GET: RequestHandler = ({ url }) => {
   const longUrl = url.searchParams.get('url');
-  if (!URL.canParse(longUrl)) {
+  if (longUrl === null || !URL.canParse(longUrl)) {
     error(422, 'Invalid URL');
   }
 
