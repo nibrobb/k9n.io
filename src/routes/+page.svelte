@@ -1,4 +1,5 @@
 <script lang="ts">
+  import LengthenCard from '#lib/LengthenCard.svelte';
   import RollCard from '#lib/RollCard.svelte';
 
   let input = $state('');
@@ -55,6 +56,8 @@
 
   <RollCard />
 </div>
+
+<LengthenCard />
 
 <div class="slop-grid-4">
   <div class="slop-card slop-stat-card slop-border-l-purple">
