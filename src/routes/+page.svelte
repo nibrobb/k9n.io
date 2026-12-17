@@ -1,4 +1,6 @@
 <script lang="ts">
+  import RollCard from '#lib/RollCard.svelte';
+
   let input = $state('');
 
   const trimmed = $derived(input.trim());
@@ -25,29 +27,33 @@
   <span class="slop-text-gradient">Welcome to k9n.io</span>
 </h1>
 
-<div class="slop-card slop-border-l-gradient slop-mb-4 numeronym">
-  <div class="slop-stack">
-    <label for="numeronym-input" class="slop-h3">Numeronym creator</label>
-    <input
-      id="numeronym-input"
-      class="slop-mono numeronym-input"
-      type="text"
-      placeholder="kubernetes"
-      autocomplete="off"
-      spellcheck="false"
-      bind:value={input}
-    />
-    {#if numeronym}
-      <div class="slop-row">
-        <span class="slop-muted">Numeronym:</span>
-        <output for="numeronym-input" class="slop-mono slop-text-gradient numeronym-output">
-          {numeronym}
-        </output>
-      </div>
-    {:else if trimmed.length > 0}
-      <p class="slop-muted">Enter a word with at least 3 characters.</p>
-    {/if}
+<div class="slop-grid-2 slop-mb-4">
+  <div class="slop-card slop-border-l-gradient">
+    <div class="slop-stack">
+      <label for="numeronym-input" class="slop-h3">Numeronym creator</label>
+      <input
+        id="numeronym-input"
+        class="slop-mono numeronym-input"
+        type="text"
+        placeholder="kubernetes"
+        autocomplete="off"
+        spellcheck="false"
+        bind:value={input}
+      />
+      {#if numeronym}
+        <div class="slop-row">
+          <span class="slop-muted">Numeronym:</span>
+          <output for="numeronym-input" class="slop-mono slop-text-gradient numeronym-output">
+            {numeronym}
+          </output>
+        </div>
+      {:else if trimmed.length > 0}
+        <p class="slop-muted">Enter a word with at least 3 characters.</p>
+      {/if}
+    </div>
   </div>
+
+  <RollCard />
 </div>
 
 <div class="slop-grid-4">
@@ -84,10 +90,6 @@
 <div data-slop-testimonials="6"></div>
 
 <style>
-  .numeronym {
-    max-width: 36rem;
-  }
-
   .numeronym-input {
     width: 100%;
     padding: 0.75rem 1rem;
