@@ -1,10 +1,11 @@
+import { deserializeSlug } from '#lib/slug.js';
 import { error, redirect } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 
 export const GET: RequestHandler = ({ params }) => {
   const longerUrl = params.slug;
 
-  const decodedUrl = atob(longerUrl);
+  const decodedUrl = deserializeSlug(longerUrl);
   if (!URL.canParse(decodedUrl)) {
     error(422, 'Bad URL');
   }
