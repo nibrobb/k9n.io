@@ -10,6 +10,8 @@ const html = `<!doctype html>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>${spec.info.title} API reference</title>
+    <meta name="description" content="Interactive reference for the k9n.io v1 API: roll dice and lengthen URLs." />
+    <link rel="canonical" href="https://k9n.io/api/v1/docs" />
     <link rel="stylesheet" href="${swaggerCssUrl}" />
   </head>
   <body>
