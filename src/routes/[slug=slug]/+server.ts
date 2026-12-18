@@ -1,14 +1,10 @@
 import { deserializeSlug } from '#lib/slug.js';
-import { error, redirect } from '@sveltejs/kit';
+import { redirect } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 
+// The `slug` param matcher (src/params.ts) has already checked that the slug decodes to a URL.
 export const GET: RequestHandler = ({ params }) => {
-  const longerUrl = params.slug;
-
-  const decodedUrl = deserializeSlug(longerUrl);
-  if (!URL.canParse(decodedUrl)) {
-    error(422, 'Bad URL');
-  }
+  const decodedUrl = deserializeSlug(params.slug);
 
   console.log(`Redirecting to ${decodedUrl}`);
 
