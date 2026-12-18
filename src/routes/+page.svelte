@@ -4,8 +4,7 @@
 
   const title = 'k9n.io – Numeronym creator, dice roller and URL lengthener';
   const description =
-    'Turn words into numeronyms (kubernetes → k8s), roll arbitrary dice, and make your links longer instead of shorter
-';
+    'Turn words into numeronyms (kubernetes → k8s), roll arbitrary dice, and make your links longer!';
   const canonical = 'https://k9n.io/';
 
   let input = $state('');
