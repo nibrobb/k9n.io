@@ -19,6 +19,7 @@
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
     rel="stylesheet"
   />
+  <title>k9n.io</title>
 </svelte:head>
 
 {@render children()}

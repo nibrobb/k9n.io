@@ -70,13 +70,13 @@
     <h2 class="slop-h3">Roll the dice</h2>
 
     <div class="controls">
-      <label>
+      <label for="roll-from">
         <span class="slop-muted">From</span>
-        <input class="slop-mono" type="number" step="1" bind:value={min} />
+        <input id="roll-from" class="slop-mono" type="number" step="1" bind:value={min} />
       </label>
-      <label>
+      <label for="roll-to">
         <span class="slop-muted">To</span>
-        <input class="slop-mono" type="number" step="1" bind:value={max} />
+        <input id="roll-to" class="slop-mono" type="number" step="1" bind:value={max} />
       </label>
       <button class="slop-btn slop-btn-primary" disabled={!valid || phase === 'rolling'}>
         Roll
