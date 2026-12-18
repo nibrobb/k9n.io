@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orbPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#030712"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="160" cy="90" r="420" fill="url(#orbPurple)"/>
+  <circle cx="1080" cy="580" r="400" fill="url(#orbCyan)"/>
+
+  <text x="96" y="300" font-family="Lato" font-weight="900" font-size="200" letter-spacing="-6" fill="url(#brand)">k9n.io</text>
+  <text x="102" y="372" font-family="Lato" font-weight="500" font-size="40" fill="#cbd5e1">Numeronyms, dice rolls and <tspan font-style="italic" fill="#f472b6">longer</tspan> URLs.</text>
+
+  <g font-family="DejaVu Sans Mono" font-size="26" fill="#e2e8f0">
+    <g transform="translate(102 448)">
+      <rect width="318" height="64" rx="14" fill="#0b1120" fill-opacity="0.85" stroke="#a855f7" stroke-opacity="0.45"/>
+      <rect width="5" height="64" rx="2" fill="#a855f7"/>
+      <text x="26" y="41">kubernetes → <tspan fill="#c084fc" font-weight="bold">k8s</tspan></text>
+    </g>
+    <g transform="translate(440 448)">
+      <rect width="246" height="64" rx="14" fill="#0b1120" fill-opacity="0.85" stroke="#06b6d4" stroke-opacity="0.45"/>
+      <rect width="5" height="64" rx="2" fill="#06b6d4"/>
+      <text x="26" y="41">1–100 → <tspan fill="#22d3ee" font-weight="bold">42</tspan></text>
+    </g>
+    <g transform="translate(706 448)">
+      <rect width="392" height="64" rx="14" fill="#0b1120" fill-opacity="0.85" stroke="#ec4899" stroke-opacity="0.45"/>
+      <rect width="5" height="64" rx="2" fill="#ec4899"/>
+      <text x="26" y="41">k9n.io/<tspan fill="#f472b6">aHR0cHM6Ly…</tspan></text>
+    </g>
+  </g>
+
+  <rect x="0" y="622" width="1200" height="8" fill="url(#edge)"/>
+</svg>
