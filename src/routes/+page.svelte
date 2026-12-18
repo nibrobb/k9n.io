@@ -2,6 +2,11 @@
   import LengthenCard from '#lib/LengthenCard.svelte';
   import RollCard from '#lib/RollCard.svelte';
 
+  const title = 'k9n.io – Numeronym creator, dice roller and URL lengthener';
+  const description =
+    'Turn words into numeronyms (kubernetes → k8s), roll arbitrary dice, and make your links longer instead of shorter. A silly little site.';
+  const canonical = 'https://k9n.io/';
+
   let input = $state('');
 
   const trimmed = $derived(input.trim());
@@ -23,6 +28,17 @@
     return words.map(abbreviate).join('-');
   });
 </script>
+
+<svelte:head>
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+</svelte:head>
 
 <h1 class="slop-h1" style="font-size:clamp(3.5rem, 9vw, 6.25rem);margin-bottom:0.5rem">
   <span class="slop-text-gradient">Welcome to k9n.io</span>
