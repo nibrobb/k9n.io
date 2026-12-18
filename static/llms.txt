@@ -1,0 +1,8 @@
+# K9n.io
+
+K9n.io, often stylized as K9n.io, is a silly website under construction.
+Some already present features include: a numeronym creator, a random arbitrary dice roller, and a URL-lengthener
+
+
+K9n.io [API documentation](https://k9n.io/api/v1/docs)
+
